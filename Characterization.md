@@ -66,23 +66,24 @@ Os repositórios em Jakarta EE são tipicamente implementados usando Jakarta Per
 O módulo DeltaSpike Data é particularmente útil na implementação de repositórios. 
 
 
-## Factories
+## Factories (Fábricas)
 
-In some cases creating entities are not as trivial as simply calling the new operator. In such cases, you will want to encapsulate entity creation using Factories. In our application, [HandlingEventFactory](https://github.com/eclipse-ee4j/cargotracker/blob/master/src/main/java/org/eclipse/cargotracker/domain/model/handling/HandlingEventFactory.java) is used to create handling events.
+Em alguns casos, criar entidades não é tão trivial como simplesmente chamar o operador `new`. 
+Nesses casos, você vai querer encapsular a criação de entidades usando Fábricas. Em nossa aplicação, [HandlingEventFactory](https://github.com/engsoft-ifal/rastreadordecarga/blob/master/src/main/java/org/eclipse/cargotracker/domain/model/handling/HandlingEventFactory.java) é usado para criar handling events.
 
-Factories are typically implemented using CDI.
+As fábricas são tipicamente implementadas usando [CDI](https://jakarta.ee/specifications/cdi/3.0/).
 
-## Domain Services
+## Domain Services (Serviços de Domínio)
 
-Domain services encapsulate key domain concepts that just are not naturally modeled as things. However, domain service method arguments and the return values are usually domain classes. Sometimes only the service interface \(what the service does\) is part of the domain layer, but the implementation \(how the service does it\) is part of the infrastructure layer. This is analogous to how repository interfaces are part of the domain layer, but the JPA implementations are not.
+Os serviços de domínio encapsulam conceitos-chave de domínio que simplesmente não são naturalmente modelados como coisas. Entretanto, os argumentos do método de serviços de domínio e os valores de retorno são geralmente classes de domínio (entidades, objetos de valor, etc). Às vezes, apenas a interface de serviço (**o que** o serviço faz) faz parte da camada de domínio, mas a implementação (**como** o serviço é feito) faz parte da camada de infraestrutura. Isto é análogo a como as interfaces de repositório são parte da camada de domínio, mas as implementações JPA não são.
 
-A good example of that is the [RoutingService](https://github.com/eclipse-ee4j/cargotracker/blob/master/src/main/java/org/eclipse/cargotracker/domain/service/RoutingService.java), which provides access to the routing system and is used to find possible routes for a given specification. The implementation, [ExternalRoutingService](https://github.com/eclipse-ee4j/cargotracker/blob/master/src/main/java/org/eclipse/cargotracker/infrastructure/routing/ExternalRoutingService.java), communicates with another system and translates to/from an external API/data model in the infrastructure layer.
+Um bom exemplo disso é o [RoutingService](https://github.com/eclipse-ee4j/cargotracker/blob/master/src/main/java/org/eclipse/cargotracker/domain/service/RoutingService.java), que fornece acesso ao sistema de roteamento e é usado para encontrar possíveis rotas para uma determinada especificação. A implementação, [ExternalRoutingService](https://github.com/eclipse-ee4j/cargotracker/blob/master/src/main/java/org/eclipse/cargotracker/infrastructure/routing/ExternalRoutingService.java), se comunica com outro sistema e se traduz para/de um modelo API/dados externos na camada de infraestrutura.
 
-[[images/routing_service.png|ATL TEXT]]
+[[images/routing_service.png|ATL TEXT]].
 
-On the other hand, if the service can be implemented strictly using the domain layer, both the interface and the implementation could be part of the domain layer.
+Por outro lado, se o serviço puder ser implementado utilizando estritamente a camada de domínio, tanto a interface quanto a implementação poderiam fazer parte da camada de domínio.
 
-## Application Services
+## Application Services (Serviços de Aplicação)
 
 Application services represent the high level business operations for the system and constitute the application layer. They provide a high-level abstraction for clients to use when interacting with the domain. The [org.eclipse.cargotracker.application](https://github.com/eclipse-ee4j/cargotracker/blob/master/src/main/java/org/eclipse/cargotracker/application) package contains all the services for the application such as [BookingService](https://github.com/eclipse-ee4j/cargotracker/blob/master/src/main/java/org/eclipse/cargotracker/application/BookingService.java) and [HandlingEventService](https://github.com/eclipse-ee4j/cargotracker/blob/master/src/main/java/org/eclipse/cargotracker/application/HandlingEventService.java). The application services are a natural place to apply concerns such as pooling, transactions and security. This is why application services are typically implemented using Enterprise Beans or transactional CDI beans.
 
