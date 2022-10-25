@@ -22,7 +22,6 @@ Sem surpresas, entidades de domínio são geralmente implementadas como entidade
 
 ## Value Objects (Objetos de Valor)
 
-
 Uma [Leg](https://github.com/engsoft-ifal/rastreadordecarga/blob/master/src/main/java/org/eclipse/cargotracker/domain/model/cargo/Leg.java) consiste em um ponto de partida e um ponto de chegada \(de [Location](https://github.com/engsoft-ifal/rastreadordecarga/blob/master/src/main/java/org/eclipse/cargotracker/domain/model/location/Location.java) e para [Location](https://github.com/engsoft-ifal/rastreadordecarga/blob/master/src/main/java/org/eclipse/cargotracker/domain/model/location/Location.java)\), e equivale a uma \"perna\" ou um trajeto de uma viagem. Uma perna não tem sentido de identidade; duas pernas com o mesmo localização inicial, localização final e viagem, pelo nosso modelo, são completamente intercambiáveis (sem identificação única). Como resultado, implementamos a perna como um Objeto de Valor imutável.
 
 Um [Itinerary](https://github.com/engsoft-ifal/rastreadordecarga/blob/master/src/main/java/org/eclipse/cargotracker/domain/model/cargo/Itinerary.java) consiste de uma lista de legs, com o local de carga (load) da primeira Leg da lista como ponto de partida do itinerário e o local de descarga (unload) do última Leg como destino final. 
@@ -54,15 +53,18 @@ Handling é outro agregado importante. Ele contém os handling events que são r
 A principal razão para não tornar o handling event parte do agregado da carga é o desempenho. 
 Eventos de movimentação são recebidos de sistemas externos, por exemplo, sistemas de gerenciamento de armazém e sistemas de movimentação portuária, que chamam nosso [HandlingReportService](https://github.com/engsoft-ifal/rastreadordecarga/blob/master/src/main/java/org/eclipse/cargotracker/interfaces/handling/rest/HandlingReportService.java) serviço REST. O número de eventos pode ser muito alto e é importante que nosso serviço web possa despachar as chamadas remotas rapidamente. Para poder suportar este caso de uso, precisamos lidar com as chamadas do serviço web de forma assíncrona, ou seja, não queremos carregar a grande estrutura de carga de forma síncrona para cada evento de manuseio recebido. Como todos os relacionamentos em um agregado devem ser tratados de forma síncrona, colocamos o handling event em um agregado próprio e somos capazes de processar os eventos rapidamente e, ao mesmo tempo, eliminar a locks no sistema.
 
-## Repositories
+## Repositories (Repositórios)
 
-With the aggregates and their roots identified it is fairly trivial to identify the Repositories. Repositories retrieve and save aggregate roots from and to persistent storage. In our application there is one Repository per aggregate root. For example, the [CargoRepository](https://github.com/eclipse-ee4j/cargotracker/blob/master/src/main/java/org/eclipse/cargotracker/domain/model/cargo/CargoRepository.java) is responsible for finding and storing cargo aggregates. The finders return Cargo instances or lists of Cargo instances.
+Com os agregados e suas raízes identificadas, é trivial identificar os Repositórios. Os Repositórios recuperam e salvam as raízes agregadas de e para armazenamentos persistentes (em geral Bancos de Dados). Em nossa aplicação há um Repositório por raiz agregada. Por exemplo, o [CargoRepository](https://github.com/engsoft-ifal/rastreadordecarga/blob/master/src/main/java/org/eclipse/cargotracker/domain/model/cargo/CargoRepository.java) é responsável por encontrar e armazenar os agregados de carga. Os buscadores retornam instâncias de Carga ou listas de instâncias de Carga.
+
 
 [[images/cargo_repository.png|ATL TEXT]]
 
-While Repository interfaces are part of the domain layer, their implementations are part of the infrastructure layer. For example the CargoRepository has a Jakarta Persistence implementation in the infrastructure layer, [JpaCargoRepository](https://github.com/eclipse-ee4j/cargotracker/blob/master/src/main/java/org/eclipse/cargotracker/infrastructure/persistence/jpa/JpaCargoRepository.java).
+Enquanto as interfaces Repository fazem parte da camada de domínio, suas implementações fazem parte da camada de infraestrutura. Por exemplo, o CargoRepository tem uma implementação de Jakarta Persistence na camada de infraestrutura, [JpaCargoRepository](https://github.com/engsoft-ifal/rastreadordecarga/blob/master/src/main/java/org/eclipse/cargotracker/infrastructure/persistence/jpa/JpaCargoRepository.java).
 
-Repositories in Jakarta EE are typically implemented using Jakarta Persistence and CDI. The DeltaSpike Data module is particularly helpful in implementing repositories. 
+Os repositórios em Jakarta EE são tipicamente implementados usando Jakarta Persistence e CDI. 
+O módulo DeltaSpike Data é particularmente útil na implementação de repositórios. 
+
 
 ## Factories
 
