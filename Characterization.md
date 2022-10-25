@@ -1,8 +1,8 @@
-Careful characterization of classes is a key activity when doing Domain-Driven Design. Fortunately, most of the time it is fairly obvious what category a particular class belongs to. Other times it is not as easy to sort out and careful analysis, team collaboration and refactoring is necessary.
+A caracterização (ou definição) cuidadosa das classes é uma atividade chave quando se faz um Projeto Dirigido por Domínio (DDD). Felizmente, na maioria das vezes, é bastante óbvio a que categoria (ou divisão) uma determinada classe pertence. Outras vezes não é tão fácil de classificar e, então, é necessária uma análise mais cuidadosa, em colaboração com a equipe e possíveis refatorações.
 
-The trickiest ones to classify are typically Entities, Aggregates, Value Objects and Domain Events. When possible, you should favor Value Objects over Entities or Domain Events, because they require less attention during implementation. Value Objects can be created and thrown away at will, and since they are immutable we can pass them around as we wish. We must be much less cavalier with Entities as identity and life-cycle have to be carefully managed.
+Os mais difíceis de classificar são tipicamente Entidades (Entities), Agregados (Aggregates), Objetos de Valor (Value Objects) e Eventos de Domínio (Domain Events). Quando possível, você deve favorecer Objetos de Valor em detrimento de Entidades ou Eventos de Domínio, pois eles requerem menos atenção durante a implementação. Objetos de Valor podem ser criados e descartados à vontade, e como eles são imutáveis, podemos passá-los (como parâmetro, por exemplo) como quisermos. Devemos mais cuidadosos com as Entidades, pois a identidade e o ciclo de vida têm que ser cuidadosamente gerenciados.
 
-Below is a short walk-through of key classes in the application and the motivation behind their implementation choice.
+Abaixo está uma breve passagem pelas classes chave da aplicação e a motivação por trás de sua escolha de implementação.
 
 ## Entities
 
