@@ -34,11 +34,11 @@ Objetos de valor são tipicamente implementados como objetos embutidos de Jakart
 
 ## Domain Events (Eventos de Domínio)
 
-Alumas coisas claramente posuem identidade, mas não possuem ciclo de vida, ou então possuem um ciclo-de-vida bem limitado com apenas um estado. Nós chamamos estas coisas de Eventos de Domínio e eles podem ser vistos como um híbrido entre Entidades e Objetos de Valor. In our application [HandlingEvent](https://github.com/eclipse-ee4j/cargotracker/blob/master/src/main/java/org/eclipse/cargotracker/domain/model/handling/HandlingEvent.java) is a Domain Event that represent a real-life event such as cargo being loaded or unloaded, customs cleared etc. They carry both a completion time and a registration time. The completion time is the time when the event occurred and the registration time is the time when the event was received by the system. The handling event ID is composed of the cargo, voyage, completion time, location and type \(LOAD, UNLOAD etc\).
+Alumas coisas claramente possuem identidade, mas não possuem ciclo de vida, ou então possuem um ciclo-de-vida bem limitado com apenas um estado. Nós chamamos estas coisas de Eventos de Domínio e eles podem ser vistos como um híbrido entre Entidades e Objetos de Valor. Em nossa aplicação [HandlingEvent](https://github.com/engsoft-ifal/rastreadordecarga/blob/master/src/main/java/org/eclipse/cargotracker/domain/model/handling/HandlingEvent.java) é um evento de Domínioque representa um evento da vida real como um carregamento (load) ou descarregamento (unload) de uma carga, desembaraço aduaneiro (alfandega) e etc. Um HandlingEvent têm uma data/hora de conclusão, uma data/hora de registro. A data/hora de conclusão é a data em que o evento ocorreu e a data/hora de registro é a data em que o evento foi recebido pelo sistema. O ID do evento é composto da carga (Cargo), viagem (Voyage), data de conclusão, local e tipo \(LOAD, UNLOAD etc\).
 
 [[images/handling_event.png|ATL TEXT]]
 
-Domain Events are usually implemented as Jakarta Persistence entities.
+Eventos de Domínio são usualmente implementadas como entidades Jakarta Persistence.
 
 ## Aggregates
 
