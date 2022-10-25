@@ -32,9 +32,9 @@ O mesmo raciocínio que se aplica a Itinerary bem como a Leg, eles não têm ide
 
 Objetos de valor são tipicamente implementados como objetos embutidos de Jakarta Persistence (Jakarta Persistence Embedded Object). Entretanto, às vezes é útil e válido implementá-los como entidades de Jakarta Persistence.
 
-## Domain Events
+## Domain Events (Eventos de Domínio)
 
-Some things clearly have identity but no life-cycle, or an extremely limited life-cycle with just one state. We call these things Domain Events and they can be viewed as hybrid of Entities and Value Objects. In our application [HandlingEvent](https://github.com/eclipse-ee4j/cargotracker/blob/master/src/main/java/org/eclipse/cargotracker/domain/model/handling/HandlingEvent.java) is a Domain Event that represent a real-life event such as cargo being loaded or unloaded, customs cleared etc. They carry both a completion time and a registration time. The completion time is the time when the event occurred and the registration time is the time when the event was received by the system. The handling event ID is composed of the cargo, voyage, completion time, location and type \(LOAD, UNLOAD etc\).
+Alumas coisas claramente posuem identidade, mas não possuem ciclo de vida, ou então possuem um ciclo-de-vida bem limitado com apenas um estado. Nós chamamos estas coisas de Eventos de Domínio e eles podem ser vistos como um híbrido entre Entidades e Objetos de Valor. In our application [HandlingEvent](https://github.com/eclipse-ee4j/cargotracker/blob/master/src/main/java/org/eclipse/cargotracker/domain/model/handling/HandlingEvent.java) is a Domain Event that represent a real-life event such as cargo being loaded or unloaded, customs cleared etc. They carry both a completion time and a registration time. The completion time is the time when the event occurred and the registration time is the time when the event was received by the system. The handling event ID is composed of the cargo, voyage, completion time, location and type \(LOAD, UNLOAD etc\).
 
 [[images/handling_event.png|ATL TEXT]]
 
