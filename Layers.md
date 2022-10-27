@@ -17,11 +17,12 @@ Além de Jakarta Faces, REST e Enterprise Beans, outras tecnologias de Jakarta E
 
 ## :factory_worker: Application
 
-The application layer is responsible for driving the workflow of the application, matching the business use cases at hand. These operations are interface-independent and can be both synchronous or asynchronous. This layer is well suited for spanning transactions, high-level logging and security.
+A camada de aplicação é responsável por conduzir o fluxo de trabalho (workflow) da aplicação, combinando com os casos de uso de negócio. Estas operações são independentes da interface e podem ser tanto síncronas quanto assíncronas. Esta camada é bem adequada para transações abrangentes (spanning), high-level logging, e segurança.
 
-Note, the application layer is very thin in terms of domain logic - it merely coordinates the domain layer objects to perform the actual work. This is very different from traditional tiered architectures that tend to look more procedural with a lot of business logic in the application layer.
+> Observe que a camada de aplicação é muito fina em termos de lógica de domínio - ela simplesmente coordena os objetos da camada de domínio para realizar o trabalho real. Isto é muito diferente das arquiteturas tradicionais de camadas que tendem a parecer mais processuais com muita lógica de negócios na camada de aplicação.
 
-The [org.eclpse.cargotracker.application](https://github.com/eclipse-ee4j/cargotracker/tree/master/src/main/java/org/eclipse/cargotracker/application) package contains all the application classes. The application layer is typically implemented using Enterprise Beans or CDI beans. Other Jakarta EE APIs likely to be used in this layer are Jakarta EE Security, Interceptors, Transactions \(in very rare situations where you would like to manage transactions yourself\) and Concurrency.
+O pacote [org.eclpse.cargotracker.application](https://github.com/engsoft-ifal/rastreadordecarga/tree/master/src/main/java/org/eclipse/cargotracker/application) contém todas as classes de Application. A camada de application é tipicamente implementada usando Enterprise Beans ou CDI Beans. Outras APIs de Jakarta EE que provavelmente serão usadas nesta camada são Jakarta EE Security, Interceptors, Transactions (em situações muito raras em que você mesmo gostaria de gerenciar transações) e Concurrency.
+
 
 ## :briefcase: Domain
 
