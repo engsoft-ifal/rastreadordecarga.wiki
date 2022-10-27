@@ -4,7 +4,7 @@ A aplicação Rastreador de Carga é organizada em camadas como a mostra a figur
 
 Como você pode ver, existem várias cadamas verticais: interfaces, application and domain, cada uma com um suporte específico da infraestrutura. Na aplicação, os [nomes do pacote](https://github.com/engsoft-ifal/rastreadordecarga/tree/master/src/main/java/org/eclipse/cargotracker) refletem estas camadas. 
 
-## Interfaces
+## :tv: Interfaces
 
 Esta camada manipula tudo que interage com o sistema \(incluindo humanos :smile:\), coisas como serviços web REST, WebSocket endpoints, web UIs, external messaging end-points and batch processes. Ele manipula interpretação, valida entradas (input validation) e tradução de dados que chegam ao sistema. Essa camada também é responsável pela serialização de dados para saída externa, como HTML, JSON ou XML através do HTTP até os navegadoes ou web service clients, ou classes DTOs, e interfaces de fachada (facade) distribuídas para clientes remotos.
 
@@ -15,7 +15,7 @@ Além disso, você pode aplicar uma camada de fachada se necessário (por exempl
 
 Além de Jakarta Faces, REST e Enterprise Beans, outras tecnologias de Jakarta EE tipicamente utilizadas na camada de interface são Jakarta EE Security, CDI, Bean Validation, JSON Processing/JSON Binding/XML Binding (para serialização), Batch, Messaging e WebSocket.
 
-## Application
+## :factory_worker: Application
 
 The application layer is responsible for driving the workflow of the application, matching the business use cases at hand. These operations are interface-independent and can be both synchronous or asynchronous. This layer is well suited for spanning transactions, high-level logging and security.
 
@@ -23,7 +23,7 @@ Note, the application layer is very thin in terms of domain logic - it merely co
 
 The [org.eclpse.cargotracker.application](https://github.com/eclipse-ee4j/cargotracker/tree/master/src/main/java/org/eclipse/cargotracker/application) package contains all the application classes. The application layer is typically implemented using Enterprise Beans or CDI beans. Other Jakarta EE APIs likely to be used in this layer are Jakarta EE Security, Interceptors, Transactions \(in very rare situations where you would like to manage transactions yourself\) and Concurrency.
 
-## Domain
+## :briefcase: Domain
 
 The domain layer is the heart of the software, and this is where the interesting stuff happens. There is one package per aggregate and to each aggregate belongs entities, value objects, domain events, a repository interface and sometimes factories \(see the Characterization section for details\). The aggregate roots are [Cargo](https://github.com/eclipse-ee4j/cargotracker/tree/master/src/main/java/org/eclipse/cargotracker/domain/model/cargo/Cargo.java), [HandlingEvent](https://github.com/eclipse-ee4j/cargotracker/tree/master/src/main/java/org/eclipse/cargotracker/domain/model/handling/HandlingEvent.java), [Location](https://github.com/eclipse-ee4j/cargotracker/tree/master/src/main/java/org/eclipse/cargotracker/domain/model/location/Location.java) and [Voyage](https://github.com/eclipse-ee4j/cargotracker/tree/master/src/main/java/org/eclipse/cargotracker/domain/model/voyage/Voyage.java).
 
@@ -31,12 +31,12 @@ The core of the business logic, such as determining whether a handling event sho
 
 The domain layer is usually implemented primarily using Jakarta Persistence, Bean Validation and CDI.
 
-## Infrastructure
+## :factory: Infrastructure
 
 In addition to the three vertical layers, there is also the infrastructure. As the picture shows, it supports all of the three layers in different ways, sometimes facilitating communication between the layers. In the most common case the infrastructure layer consists of Repository implementations interacting with a database. In simple terms, the infrastructure consists of everything that exists independently of our application: external/third-party resources, persistence/database engines, messaging back-ends, legacy systems, and so on.
 
 All of the infrastructure classes are in the [org.eclipse.cargotracker.infrastructure](https://github.com/eclipse-ee4j/cargotracker/tree/master/src/main/java/org/eclipse/cargotracker/infrastructure) package. We use Jakarta Persistence, CDI, Messaging and the REST client API in this layer. The application will mostly have Jakarta Persistence code in this layer encapsulated with thin CDI bean Repository classes. Other Jakarta EE APIs commonly used in this layer include Jakarta Mail and XML Web Services clients.
 
-## Are Layers Mandatory?
+## :+1:  Are Layers Mandatory?
 
-Very few things in DDD are mandatory, layering is no exception. You should use layers if you believe they add value in keeping your application maintainable. Indeed even if you do choose to use layers, you do not need to use them everywhere in your application as an absolute requirement. If you look closely in the application as well as the opening image in this section, it is perfectly OK to skip layers per use case. For example, it is quite common for the interface layer to skip the application layer and communicate directly with the domain layer. In many other cases, having a layer will clearly add value by separating concerns, improving testability, reducing coupling and enhancing semantic clarity. A helpful example of this is the [BookingService](https://github.com/eclipse-ee4j/cargotracker/tree/master/src/main/java/org/eclipse/cargotracker/application/internal/DefaultBookingService.java) implementation.
+Muito poucas coisas no DDD são obrigatórias, as camadas (layering) não é exceção. Você deve usar camadas se você acredita que elas agregam valor na manutenção de sua aplicação. De fato, mesmo se você optar por usar camadas, você não precisa usá-las em todos os lugares em sua aplicação como um requisito obrigatório. Se você olhar atentamente na aplicação, bem como a imagem de abertura nesta seção, não há problema em pular camadas por caso de uso. Por exemplo, é bastante comum que a camada de interface pule a camada da aplicação e se comunique diretamente com a camada de domínio. Em muitos outros casos, ter uma estratura de camadas clara agregará valor ao separar as preocupações/responsabilidades, melhorando a testabilidade, reduzindo o acoplamento e aumentando a clareza semântica. Um exemplo útil disto é a implementação [BookingService](https://github.com/engsoft-ifal/rastreadordecarga/tree/master/src/main/java/org/eclipse/cargotracker/application/internal/DefaultBookingService.java).
