@@ -32,13 +32,20 @@ Exemplo:
 `Como um usuário do Whatsapp, eu quero um ícone de câmera na caixa de escrita do chat para capturar e enviar fotos para que eu possa clicar e compartilhar minhas fotos simultaneamente com todos os meus amigos.`
 
 
+## Papéis identificados
+* Usuário comum
+* Funcionário administrativo (que gerencia ativamente as cargas)
+* Funcionário do porto (que manipula a carga)
+
 ## Backlog para a aplicação Rastreador de Carga
 
 ### Rastrear uma carga através de uma interface web pública.
 
-* `Como um ... eu quero ... para que eu possa ...`
-* `Como um ... eu quero ... para que eu possa ...`
-* `Como um ... eu quero ... para que eu possa ...`
+* `Como um usuário comum, eu gostaria de acessar um site bem simples/fácil e saber a localização da minha carga para que eu possa acompanhar o envio do  produto que adquiri`
+* `Como um usuário comum, eu quero ter um identificador único da carga, para que eu possa realizar uma busca usando esse identificador`
+* `Como um usuário comum, eu quero saber a localização atual da minha carga e o status, para que eu possa ficar tranquilo quanto aos prazos de chegada`
+* `Como um usuário, comum eu quero ..., para que ...`
+
 
 ### Monitorar cargas usando tanto um painel de instrumentos (dashboard) como um mapa.
 
