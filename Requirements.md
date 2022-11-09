@@ -1,8 +1,7 @@
 ## Contexto
 
 O Rastreador de Carga refere-se à uma aplicação para rastrear cargas transportadas por navios. 
-Além de avaliar se o planejamento de rotas está sendo cumprido, o rastreamento de cargas nos permite fornecer informações em tempo real para nossos clientes a respeito de suas cargas, de maneira totalmente grátis com rapidez e segurança.  
-Assim, também é possível ter conhecimento sobre qualquer ocorrência que possa impactar nos prazos estabelecidos.
+Além de avaliar se o planejamento de rotas está sendo cumprido, o rastreamento de cargas nos permite fornecer informações em tempo real para nossos clientes a respeito de suas cargas, de maneira totalmente grátis com rapidez e segurança. Assim, também é possível ter conhecimento sobre qualquer ocorrência que possa impactar nos prazos estabelecidos.
 
 O rastreamento de cargas é uma das tarefas mais desafiadoras que as empresas da cadeia de suprimentos enfrentam diariamente, principalmente devido à baixa visibilidade uma vez que o embarque tenha deixado seu ponto de origem. As empresas que enviam cargas valiosas freqüentemente sofrem com a má administração da carga e, em particular, com tentativas de roubo e adulteração, que muitas vezes levam a danos financeiros significativos. Além de assegurar cargas valiosas, é necessário o monitoramento da carga ao longo da viagem, do ponto de origem até o ponto de entrega, para evitar essas potenciais perdas financeiras.
 
@@ -43,8 +42,11 @@ Exemplo:
 
 * `Como um usuário comum, eu gostaria de acessar um site bem simples/fácil e saber a localização da minha carga para que eu possa acompanhar o envio do  produto que adquiri`
 * `Como um usuário comum, eu quero ter um identificador único da carga, para que eu possa realizar uma busca usando esse identificador`
-* `Como um usuário comum, eu quero saber a localização atual da minha carga e o status, para que eu possa ficar tranquilo quanto aos prazos de chegada`
-* `Como um usuário, comum eu quero ..., para que ...`
+* `Como um usuário comum, eu quero saber a localização atual da minha carga e o status, para que eu possa acompanhar a entrega`
+* `Como um usuário comum, eu quero saber o tempo estimado de chegada da carga no destino, dado que quero me manter atualizado sobre o prazo de chegada`
+* `Como um usuário comum, eu quero visualizar o histórico da manipulação/movimentação da carga com informações da cidade/porto, data e hora da movimentação, para acompanhar os prazos`
+* `Como um usuário comum, eu quero receber um email a cada movimentação/manipulação da minha carga, para que eu não esqueça de acompanhar a entrega`
+* `Como um usuário comum, eu quero visualizar a localização atual e o histórico de movientações nos portos através de um mapa, assim consigo acompanhar por uma interface gráfica mais amigável`
 
 
 ### Monitorar cargas usando tanto um painel de instrumentos (dashboard) como um mapa.
