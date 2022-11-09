@@ -64,7 +64,6 @@ Exemplo:
 ### Registrar eventos do ciclo de vida de uma carga usando uma interface móvel (para celular ou tablet).
 
 * `Como um funcionário do porto, eu quero registrar eventos de manipulação de uma carga através de uma interface no celular, para que eu não precisa de um computador para registrar os eventos`
-* `Como um funcionários do porto, eu quero ..., para que eu possa ...`
 
 ### Registrar eventos do ciclo de vida da carga em lotes, usando uma interface de processamento de arquivos.
 
