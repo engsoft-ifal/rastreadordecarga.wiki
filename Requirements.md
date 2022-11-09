@@ -51,21 +51,20 @@ Exemplo:
 
 ### Monitorar cargas usando tanto um painel de instrumentos (dashboard) como um mapa.
 
-* `Como um ... eu quero ... para que eu possa ...`
-* `Como um ... eu quero ... para que eu possa ...`
-* `Como um ... eu quero ... para que eu possa ...`
+* `Como um funcionário administrativo eu quero visualizar todas as cargas registradas no sistema separadas em grupos pelo status da carga, desta forma posso facilmente visualizar cargas problemáticas`
+* `Como um funcionário administrativo eu quero visualizar um mapa com as marcações de todas as cargas, em tempo real, nos seus respectivos portos/cidades, para que eu possar ter uma visão abrangente sobre sobrecargas em portos/cidades`
+* `Como um funcionário administrativo eu quero visualizar detlhes de uma carga, com todas as informações de histórico, para que eu possa ter informações mais precisas em caso de problema com a carga`
 
 ### Reservar e encaminhamar cargas.
 
-* `Como um ... eu quero ... para que eu possa ...`
-* `Como um ... eu quero ... para que eu possa ...`
-* `Como um ... eu quero ... para que eu possa ...`
+* `Como um funcionário administrativo eu quero reservar cargas para serem entregues ao destino através de navios`
+* `Como um funcionário administrativo eu desejo que o sistema gere opções de rotas automaticamente para eu escolher a melhor opção`
+* `Como um funcionário administrativo eu desejo que o sistema permita eu criar uma rota manualmente, sem precisar usar as rotas geradas automaticamente pelo sistema`
 
 ### Registrar eventos do ciclo de vida de uma carga usando uma interface móvel (para celular ou tablet).
 
-* `Como um ... eu quero ... para que eu possa ...`
-* `Como um ... eu quero ... para que eu possa ...`
-* `Como um ... eu quero ... para que eu possa ...`
+* `Como um funcionário do porto, eu quero registrar eventos de manipulação de uma carga através de uma interface no celular, para que eu não precisa de um computador para registrar os eventos`
+* `Como um funcionários do porto, eu quero ..., para que eu possa ...`
 
 ### Registrar eventos do ciclo de vida da carga em lotes, usando uma interface de processamento de arquivos.
 
