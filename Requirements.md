@@ -32,31 +32,33 @@ Exemplo:
 `Como um usuário do Whatsapp, eu quero um ícone de câmera na caixa de escrita do chat para capturar e enviar fotos para que eu possa clicar e compartilhar minhas fotos simultaneamente com todos os meus amigos.`
 
 
-## Rastrear uma carga através de uma interface web pública.
+## Backlog para a aplicação Rastreador de Carga
+
+### Rastrear uma carga através de uma interface web pública.
 
 * `Como um ... eu quero ... para que eu possa ...`
 * `Como um ... eu quero ... para que eu possa ...`
 * `Como um ... eu quero ... para que eu possa ...`
 
-## Monitorar cargas usando tanto um painel de instrumentos (dashboard) como um mapa.
+### Monitorar cargas usando tanto um painel de instrumentos (dashboard) como um mapa.
 
 * `Como um ... eu quero ... para que eu possa ...`
 * `Como um ... eu quero ... para que eu possa ...`
 * `Como um ... eu quero ... para que eu possa ...`
 
-## Reservar e encaminhamar cargas.
+### Reservar e encaminhamar cargas.
 
 * `Como um ... eu quero ... para que eu possa ...`
 * `Como um ... eu quero ... para que eu possa ...`
 * `Como um ... eu quero ... para que eu possa ...`
 
-## Registrar eventos do ciclo de vida de uma carga usando uma interface móvel (para celular ou tablet).
+### Registrar eventos do ciclo de vida de uma carga usando uma interface móvel (para celular ou tablet).
 
 * `Como um ... eu quero ... para que eu possa ...`
 * `Como um ... eu quero ... para que eu possa ...`
 * `Como um ... eu quero ... para que eu possa ...`
 
-## Registrar eventos do ciclo de vida da carga em lotes, usando uma interface de processamento de arquivos.
+### Registrar eventos do ciclo de vida da carga em lotes, usando uma interface de processamento de arquivos.
 
 * `Como um ... eu quero ... para que eu possa ...`
 * `Como um ... eu quero ... para que eu possa ...`
