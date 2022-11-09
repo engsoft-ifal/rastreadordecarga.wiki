@@ -1,24 +1,10 @@
 ## Contexto
 
 O Rastreador de Carga refere-se à uma aplicação para rastrear cargas transportadas por navios. 
-Além de avaliar se o planejamento de rotas está sendo cumprido, o rastreamento de cargas nos permite fornecer informações em tempo real para nossos clientes a respeito de suas cargas. 
+Além de avaliar se o planejamento de rotas está sendo cumprido, o rastreamento de cargas nos permite fornecer informações em tempo real para nossos clientes a respeito de suas cargas, de maneira totalmente grátis com rapidez e segurança.  
 Assim, também é possível ter conhecimento sobre qualquer ocorrência que possa impactar nos prazos estabelecidos.
 
 O rastreamento de cargas é uma das tarefas mais desafiadoras que as empresas da cadeia de suprimentos enfrentam diariamente, principalmente devido à baixa visibilidade uma vez que o embarque tenha deixado seu ponto de origem. As empresas que enviam cargas valiosas freqüentemente sofrem com a má administração da carga e, em particular, com tentativas de roubo e adulteração, que muitas vezes levam a danos financeiros significativos. Além de assegurar cargas valiosas, é necessário o monitoramento da carga ao longo da viagem, do ponto de origem até o ponto de entrega, para evitar essas potenciais perdas financeiras.
-
-
-Os seguintes exemplos de histórias de usuários foram escritos para descrever a funcionalidade em uma versão inicial da aplicação Rastreado de Carga. Estas histórias estão sendo escritas em 2022. A criação das histórias darão suporte para as disciplinas de engenharia de software (e correlatas) do IFAL-Maceió.
-
-Lembrando: Uma história de usuário (**user story**) é um requisito para qualquer funcionalidade ou recurso. Uma história de usuário deve ser escrita escrita em uma ou duas linhas (no máximo em até 5 linhas). Uma história de usuário é geralmente a exigência mais simples possível e é sobre uma **e apenas uma** funcionalidade (ou um recurso).
-
-O formato padrão mais comumente utilizado para a criação de uma história de usuário é o indicado abaixo:
-
-`Como um <papel/cliente do usuário>, eu quero <objetivo a ser alcançado> para que eu possa <objetivo>.`
-
-Exemplo:
-
-`Como um usuário do Whatsapp, eu quero um ícone de câmera na caixa de escrita do chat para capturar e enviar fotos para que eu possa clicar e compartilhar minhas fotos simultaneamente com todos os meus amigos.`
-
 
 ## Resumo das principais funcionalidades
 
@@ -28,16 +14,53 @@ Exemplo:
 * Registrar eventos do ciclo de vida de uma carga usando uma interface móvel (para celular ou tablet).
 * Registrar eventos do ciclo de vida da carga em lotes, usando uma interface de processamento de arquivos.
 
+
+## Requisitos
+
+Os seguintes exemplos de histórias de usuários foram escritos para descrever a funcionalidade em uma versão inicial da aplicação Rastreado de Carga. Estas histórias estão sendo escritas em 2022. A criação das histórias darão suporte para as disciplinas de engenharia de software (e correlatas) do IFAL-Maceió.
+
+Lembrando: Uma história de usuário (**user story**) é um requisito para qualquer funcionalidade ou recurso. 
+Uma história de usuário deve ser escrita escrita em uma ou duas linhas (no máximo em até 5 linhas). 
+Uma história de usuário é geralmente a exigência mais simples possível e é sobre uma **e apenas uma** funcionalidade (ou um recurso). 
+
+O formato padrão mais comumente utilizado para a criação de uma história de usuário é o indicado abaixo:
+
+`Como um <papel/usuário do sistema>, eu quero/gostaria de <funcionalidade desejada> para que eu possa <objetivo>.`
+
+Exemplo:
+
+`Como um usuário do Whatsapp, eu quero um ícone de câmera na caixa de escrita do chat para capturar e enviar fotos para que eu possa clicar e compartilhar minhas fotos simultaneamente com todos os meus amigos.`
+
+
 ## Rastrear uma carga através de uma interface web pública.
+
+* `Como um ... eu quero ... para que eu possa ...`
+* `Como um ... eu quero ... para que eu possa ...`
+* `Como um ... eu quero ... para que eu possa ...`
 
 ## Monitorar cargas usando tanto um painel de instrumentos (dashboard) como um mapa.
 
+* `Como um ... eu quero ... para que eu possa ...`
+* `Como um ... eu quero ... para que eu possa ...`
+* `Como um ... eu quero ... para que eu possa ...`
+
 ## Reservar e encaminhamar cargas.
+
+* `Como um ... eu quero ... para que eu possa ...`
+* `Como um ... eu quero ... para que eu possa ...`
+* `Como um ... eu quero ... para que eu possa ...`
 
 ## Registrar eventos do ciclo de vida de uma carga usando uma interface móvel (para celular ou tablet).
 
+* `Como um ... eu quero ... para que eu possa ...`
+* `Como um ... eu quero ... para que eu possa ...`
+* `Como um ... eu quero ... para que eu possa ...`
+
 ## Registrar eventos do ciclo de vida da carga em lotes, usando uma interface de processamento de arquivos.
 
+* `Como um ... eu quero ... para que eu possa ...`
+* `Como um ... eu quero ... para que eu possa ...`
+* `Como um ... eu quero ... para que eu possa ...`
 
 
 
