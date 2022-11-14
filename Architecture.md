@@ -14,5 +14,5 @@ Neste projeto, vamos trabalhar com alguns diagramas UML, em especial diagram de 
 
 ### Cargo aggregate
 
-
+[[images/cargo-aggregate.png|ALT TEXT]]
 
