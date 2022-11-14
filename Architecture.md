@@ -24,3 +24,15 @@ O agregado de handling, o qual a entidade HandlingEvent é a raiz do agregado.
 
 [[images/handling-aggregate.png|ALT TEXT]]
 
+### Location aggregate
+
+O agregado location, o qual a entidade Location é a raiz do agregado.
+
+[[images/location-aggregate.png|ALT TEXT]]
+
+### Voyage aggregate
+
+O agregado voyage, o qual a entidade Voyage é a raiz do agregado.
+
+[[images/voyage-aggregate.png|ALT TEXT]]
+
