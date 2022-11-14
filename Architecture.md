@@ -14,5 +14,13 @@ Neste projeto, vamos trabalhar com alguns diagramas UML, em especial diagram de 
 
 ### Cargo aggregate
 
+O agregado cargo, o qual a entidade Cargo é a raiz do agregado. 
+
 [[images/cargo-aggregate.png|ALT TEXT]]
+
+### Handling aggregate
+
+O agregado de handling, o qual a entidade HandlingEvent é a raiz do agregado.
+
+[[images/handling-aggregate.png|ALT TEXT]]
 
