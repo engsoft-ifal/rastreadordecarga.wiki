@@ -1,4 +1,4 @@
-O projeto Cargo Tracker demonstra como você pode desenvolver aplicações com a plataforma Jakarta EE utilizando as melhores práticas arquiteturais amplamente adotadas como o Domain-Driven Design (DDD). O projeto é baseado diretamente na conhecida [aplicação modelo original](http://dddsample.sourceforge.net/) desenvolvida pela empresa [Domain Language](http://domainlanguage.com/) de Eric Evans e pela empresa sueca de consultoria de software [Citerus](http://www.citerus.se).
+O projeto Cargo Tracker demonstra como você pode desenvolver aplicações com a plataforma Jakarta EE utilizando as melhores práticas arquiteturais amplamente adotadas como o Domain-Driven Design (DDD). O projeto é baseado diretamente na conhecida [aplicação modelo original](https://github.com/citerus/dddsample-core) desenvolvida pela empresa [Domain Language](http://domainlanguage.com/) de Eric Evans e pela empresa sueca de consultoria de software [Citerus](http://www.citerus.se).
 
 * A seção [[Getting Started|Getting-Started]] fornece uma breve orientação sobre o projeto.
 * A seção [[Eclipse IDE|Eclipse-IDE]] fornece instruções detalhadas sobre como começar com a IDE Eclipse.
