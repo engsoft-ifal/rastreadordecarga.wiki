@@ -9,7 +9,7 @@ O rastreamento de cargas é uma das tarefas mais desafiadoras que as empresas da
 
 * Rastrear uma carga através de uma interface web pública.
 * Monitorar cargas usando tanto um painel de instrumentos (dashboard) como um mapa.
-* Reservar e encaminhamar cargas.
+* Reservar e encaminhar cargas.
 * Registrar eventos do ciclo de vida de uma carga usando uma interface móvel (para celular ou tablet).
 * Registrar eventos do ciclo de vida da carga em lotes, usando uma interface de processamento de arquivos.
 
